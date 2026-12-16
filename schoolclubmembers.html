@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Club Members</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="club-page">
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="elementchecker.html">Element Checker</a></li>
+            <li><a href="schoolclubmembers.html">School Club Members</a></li>
+            <li><a href="meetthecreator.html">Meet the Creator</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1> Add a new club member</h1>
+
+        <label for="first">First Name:</label>
+        <input type="text" id="first" name="first"><br><br>
+
+        <label for="last">Last Name:</label>
+        <input type="text" id="last" name="last"><br><br>
+
+        <button class="btn" py-click="add_member">Add Member</button>
+        <p id="club_member_message"></p>
+
+        <br> <hr> <br>
+
+        <h2>Club Members:</h2>
+        <div id="output"></div>
+        <script type="py" src="./main.py"></script>
+    </div>
+        <footer>
+            <p>&copy; Drill 2 | Bae, Esther </p>
+        </footer>
+
+</body>

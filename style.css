@@ -1,0 +1,279 @@
+
+/* GENERAL STYLES */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url(background.png);
+}
+
+h1, h3{
+    font-family: 'georgia', 'times new roman', serif;
+    font-weight: bolder;
+    text-align: center;
+}
+
+h2, p, .btn{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.student-page .btn:hover, .element-page .btn:hover{
+    background-color: rgb(31, 36, 43);
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(1px); 
+}
+
+input:focus {
+    outline: 2px solid #eec650;
+    box-shadow: 0 0 10px #dcbb599f;
+}
+
+hr{
+    border: 1px solid rgb(42, 48, 58);
+    width: 50%;
+    margin: 10px auto;
+}
+
+input{
+    font-family: 'Courier New', Courier, monospace;
+    border: none;
+    font-size: 18px;
+}
+
+footer {
+    font-family:'Courier New', Courier, monospace;
+    background-color: rgb(42, 48, 58);
+    color: white;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background-color: rgb(42, 48, 58);
+    padding: 10px;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    font-family: 'georgia', 'times new roman', serif;
+    display: inline-block;
+    border: 1px solid white;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.265);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.2s;
+    padding: 10px 23px;
+}
+
+.navbar a:hover {
+    color: #f6d779;
+    border-color: #f6d779;
+    transform: scale(1.04);
+    box-shadow: 0 0 10px #f6d77949;
+}
+
+.navbar a:active {
+    transform: scale(1);
+}
+
+/* STUDENT CHECKER PAGE */
+
+.student-page {
+    text-align: center;
+}
+
+.student-page .container {
+    background-color: rgb(72, 83, 100);
+    width: 40%;
+    padding: 30px;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.251);
+}
+
+.student-page .btn {
+    background-color: rgb(42, 48, 58);
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+    transition: 0.2s;
+    border: none;
+}
+
+.student-page input, .student-page .btn{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.student-page #student_result {
+    color: white;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* ELEMENT CHECKER PAGE */
+
+.element-page .element-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgba(255, 255, 255, 0.209);
+    width: 80%;
+    padding: 40px;
+    margin: 3rem auto 0;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.251);
+    box-sizing: border-box;
+}
+
+.element-page .container_input {
+    background-color: rgb(72, 83, 100);
+    color: white;
+    width: 50%;
+    padding: 20px;
+    margin: 0;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.251);
+    box-sizing: border-box;
+}
+
+.element-page input,
+.element-page button {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+.element-page button {
+    background-color: rgb(42, 48, 58);
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+    transition: 0.2s;
+    border: none;
+}
+
+
+/* SCHOOL CLUB MEMBERS PAGE */
+
+.club-page .container {
+    margin: 5rem auto 0;
+    max-width: 700px;
+    background-color: rgba(255, 255, 255, 0.209);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.251);
+}
+
+.club-page label {
+    display: block;
+    margin-top: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.club-page input{
+    color: white;
+    background-color: rgba(72, 83, 100, 0.694);
+    width: calc(100% - 22px);
+    margin-top: 5px;
+    border: 1px solid rgb(72, 83, 100);
+}
+
+.club-page .btn {
+    background-color: rgb(72, 83, 100);
+    color: white;
+    font-size: 20px;
+    width: 100%;
+    margin-top: 20px;
+    border: none;
+    transition: 0.2s;
+}
+
+.club-page .btn:hover {
+    background-color: rgb(50, 57, 69);
+    transform: translateY(-1px);
+
+}
+
+.club-page input, .club-page .btn {
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.club-page #message {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* MEET THE CREATOR PAGE */
+
+.creator-page {
+    text-align: center;
+}
+.creator-page .container{
+    width: 25%;
+    background-color: rgb(72, 83, 100);
+    padding: 30px;
+    margin: 3rem auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.251);
+}
+
+.creator-page img {
+    width: 215px;
+    height: 215px;
+    object-fit: cover;
+    border-radius: 50%;
+    outline: 2px solid #ffffff;
+    box-shadow: 0 0 10px #ffffff9f;
+}
+
+.creator-page .box{
+    border: 1px solid white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.175);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.265);
+    color: white;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.creator-page ul{
+    color: white;
+    list-style-position: inside;
+    padding: 0;
+}
+
+.creator-page hr{
+    border-top: 1px solid white;
+    width: 80%;
+    margin: 20px auto;
+}
+

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element Checker</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="element-page">
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="elementchecker.html">Element Checker</a></li>
+            <li><a href="schoolclubmembers.html">School Club Members</a></li>
+            <li><a href="meetthecreator.html">Meet the Creator</a></li>
+        </ul>
+    </nav>
+
+    <br><br>
+
+    <h1>Element Checker</h1>
+    
+    <div class="element-layout">
+
+        <div> <img src="periodic-table.png" alt="Periodic Table" style="width: 90%;"> </div>
+        
+        <div class="container_input">
+
+            <p>Enter an element's chemical symbol to check its details:</p>
+
+            <input type="text" id="symbol" placeholder="Enter element">
+            <button class="btn" py-click="check_element">Check Element</button>
+
+            <p id="element_result"></p>
+
+            <script type="py" src="./main.py"></script>
+        
+        </div>
+        
+    </div>
+        <footer>
+            <p>&copy; Skills Test | Bae, Esther </p>
+        </footer>
+</body>
+    
